@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+storage/
+chunk_summaries.txt
+final_summary.txt
